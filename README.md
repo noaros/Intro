@@ -1,18 +1,19 @@
 # Welcome
 
-Just getting started here to document various educational projects, especially microcontrollers, Linux, or AI. Some weirder things may show up as well.
+Various projects, mostly embedded software, Linux, or AI. Some weirder things may show up as well.
 
-And so it begins...
-
+## AI
 [AI-Agents](https://github.com/noaros/AI-Agents)
 
 [AI-Demo](https://github.com/noaros/AI-Demo)
+
+## Linux
 
 [Arch](https://github.com/noaros/Arch)
 
 [LFS](https://github.com/noaros/LFS)
 
-<hr>
+## Embedded
 
 [Blinky-Printf](https://github.com/noaros/Blinky-Printf)
 
