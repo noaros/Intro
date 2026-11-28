@@ -39,6 +39,8 @@ Various projects, mostly embedded software, Linux, or AI. Some weirder things ma
 
 [Scope-Logic](https://github.com/noaros/Scope-Logic)
 
-[CAN-Bus](https://github.com/noaros/CAN-Bus)
+[Modbus](https://github.com/noaros/Modbus)
+
+[CAN Bus](https://github.com/noaros/CAN-Bus)
 
 
